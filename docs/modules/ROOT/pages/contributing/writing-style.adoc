@@ -85,19 +85,7 @@
 |===
 ----
 
-首頁文件列表建議維持三欄，讓讀者可以直接判斷是否需要打開文件：
-
-[source,asciidoc]
-----
-[cols="30%,45%,25%", options="header"]
-|===
-|文件 |重點 |適合情境
-
-|xref:example.adoc[文件名稱]
-|一句話說明文件重點。
-|說明何時適合查閱這篇文件。
-|===
-----
+首頁依 `nav.adoc` 自動列出文章。可在 `scripts/summaries.json` 以文件相對路徑為鍵，依序補上重點和適合查閱的情境。
 
 == 程式碼與指令
 
@@ -161,7 +149,7 @@ https://docs.antora.org/[Antora 官方文件]
 * 檔案已放在合適的分類目錄。
 * 標題、頁首屬性與章節層級一致。
 * `docs/modules/ROOT/nav.adoc` 已加入必要導覽。
-* `docs/modules/ROOT/pages/index.adoc` 已加入首頁分類表格，或確認不需要出現在首頁。
+* 執行 `npm run docs:site` 後，已確認首頁分類和關鍵字搜尋可找到新文章。
 * 指令、連結與 xref 可正常建置。
 * 內容沒有放入公開讀者不需要知道的整理來源或內部脈絡。
 

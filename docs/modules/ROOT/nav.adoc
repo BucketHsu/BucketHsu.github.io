@@ -5,6 +5,9 @@
 ** xref:java/java-layering-dto-dao-entity.adoc[Java MVC / MVVM 分層與 DTO、DAO、Entity、Repository]
 ** xref:java/character-encoding-guide.adoc[字元、字集與編碼整理]
 ** xref:frontend/html5-semantic-elements.adoc[HTML5 語意化 Element 使用規範]
+** xref:reference/java-frontend-concepts.adoc[Java 與前端觀念]
+
+* Tomcat
 ** xref:java/tomcat-server-xml.adoc[Tomcat server.xml 設定]
 ** xref:java/tomcat-pkcs12-objectidentifier-error.adoc[Tomcat 8 載入 PKCS#12 憑證發生 ObjectIdentifier 錯誤]
 
@@ -17,48 +20,53 @@
 ** xref:network/nginx-guide.adoc[Nginx 實務指南]
 ** xref:network/nginx-directive-reference.adoc[Nginx 常用設定指令參考]
 ** xref:network/cloud-onprem-web-architecture.adoc[雲端前端與地端 Spring Boot / Database 架構]
+** xref:reference/http-network-notes.adoc[HTTP 與網路基礎]
 ** xref:network/tls-tcp-smb-cifs-nfs.adoc[TLS、TCP、SMB/CIFS、NFS 基礎與差異]
 ** xref:network/ssh-key-authentication-guide.adoc[SSH 金鑰登入、Server 設定與金鑰產生指南]
 
-* Container 與 Kubernetes
+* Docker 與 Podman
 ** xref:container/wsl-docker-engine-without-desktop.adoc[WSL 2 移除 Docker Desktop 並安裝 Docker Engine]
 ** xref:container/docker-compose-notes.adoc[Docker Compose 整理]
 ** xref:container/docker-cleanup-policy.adoc[Docker / Podman 清理策略說明]
 ** xref:container/container-shell-backspace.adoc[Container 內 Backspace 無法使用]
+** xref:reference/container-k8s-notes.adoc[Container 與 Kubernetes]
+
+* Kubernetes
 ** xref:k8s/ckad-practice-notes.adoc[CKAD 考古題與練習題]
 ** xref:k8s/kubeadm-certificate-expiration.adoc[Kubernetes kubeadm 憑證過期處理]
 ** xref:k8s/ingress-nginx-troubleshooting.adoc[Kubernetes Ingress-nginx 導入與問題排除]
 ** xref:k8s/pv-local-to-cifs.adoc[Kubernetes PV 由 Local 改為 CIFS / SMB CSI]
 
 * 資安與憑證
-** xref:security/web-crypto-basics.adoc[加密、Hash、HMAC 與簽章基礎]
 ** xref:security/digital-certificates-guide.adoc[數位憑證與 Web Server 部署]
 ** xref:security/certificate-renewal-hot-reload.adoc[Let's Encrypt 自動續期與憑證熱更新]
 ** xref:security/web-security-headers.adoc[資安名詞與 Web 安全 Header]
 ** xref:security/dependency-check-nvd-mirror-guide.adoc[OWASP Dependency-Check 與內網 NVD Mirror]
+** xref:security/web-crypto-basics.adoc[加密、Hash、HMAC 與簽章基礎]
 
-* Git、CI/CD、AI 與開發工具
+* Git 與 CI/CD
 ** xref:tools/git-branch-fetch-pull-mr-workflow.adoc[Git 分支協作實務：Fetch、Pull、Merge 與 MR / PR]
 ** xref:tools/gitlab-github-first-use-guide.adoc[GitLab 與 GitHub 初次使用差異指南]
 ** xref:tools/gitlab-github-operations-guide.adoc[GitLab 與 GitHub 操作差異及 Repository 初始設定]
 ** xref:tools/dependency-update-guide.adoc[套件依賴更新流程]
-** xref:tools/ide-shortcuts-comparison.adoc[Eclipse、IntelliJ IDEA 與 VS Code 快捷鍵對照]
-** xref:tools/nssm-windows-service-guide.adoc[使用 NSSM 將 Java 程式註冊為 Windows Service]
-** xref:tools/notepadpp-delete-matching-lines.adoc[Notepad++ 刪除包含特定字串的整行]
-** xref:tools/ai-cli-notes.adoc[AI CLI 注意事項]
-** xref:tools/self-hosted-ai-code-review-platform-guide.adoc[自架 AI 推論平台、模型選型與 GitLab Code Review 導入指南]
 
-* 綜合參考
-** xref:reference/technical-links.adoc[技術相關參考網頁]
-** xref:reference/http-network-notes.adoc[HTTP 與網路基礎]
+* AI 與模型
+** xref:tools/self-hosted-ai-code-review-platform-guide.adoc[自架 AI 推論平台、模型選型與 GitLab Code Review 導入指南]
+** xref:tools/ai-cli-notes.adoc[AI CLI 注意事項]
+** xref:reference/ai-cli-notes.adoc[AI CLI 與模型工具]
+
+* 系統與開發工具
 ** xref:reference/linux-shell-notes.adoc[Linux 與 Shell]
+** xref:tools/nssm-windows-service-guide.adoc[使用 NSSM 將 Java 程式註冊為 Windows Service]
+** xref:tools/ide-shortcuts-comparison.adoc[Eclipse、IntelliJ IDEA 與 VS Code 快捷鍵對照]
+** xref:tools/notepadpp-delete-matching-lines.adoc[Notepad++ 刪除包含特定字串的整行]
 ** xref:reference/editor-cli-notes.adoc[文字編輯器與 CLI 工具]
 ** xref:reference/development-tools-notes.adoc[開發與建置工具]
-** xref:reference/container-k8s-notes.adoc[Container 與 Kubernetes]
-** xref:reference/java-frontend-concepts.adoc[Java 與前端觀念]
-** xref:reference/ai-cli-notes.adoc[AI CLI 與模型工具]
+
+* 地政與參考資料
 ** xref:reference/land-office-terms-en.adoc[地政名詞英文對照]
 ** xref:reference/taiwan-county-id-codes.adoc[台灣縣市英文、代碼與身分證字號對照表]
+** xref:reference/technical-links.adoc[技術相關參考網頁]
 
 * 文件維護
 ** xref:contributing/writing-style.adoc[文件撰寫規範]

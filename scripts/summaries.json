@@ -1,0 +1,198 @@
+{
+  "java/java-access-modifiers-and-type-guide.adoc": [
+    "public、protected、private、static、final、abstract、Interface、Record、Sealed Type 與多執行緒修飾詞。",
+    "理解 Java 存取範圍、繼承設計、型別選擇或快速查找關鍵字用途。"
+  ],
+  "java/java-layering-dto-dao-entity.adoc": [
+    "MVC、MVVM 與 Java 常見分層物件的責任差異。",
+    "討論專案分層與命名。"
+  ],
+  "java/character-encoding-guide.adoc": [
+    "ASCII、Big5、MS950、UTF-8、Java、資料庫與網頁編碼。",
+    "排查亂碼與資料交換問題。"
+  ],
+  "frontend/html5-semantic-elements.adoc": [
+    "HTML5 語意元素與可維護結構。",
+    "改善前端頁面結構。"
+  ],
+  "java/tomcat-server-xml.adoc": [
+    "HTTP / HTTPS Connector、TLS 與憑證部署。",
+    "設定 Tomcat Connector。"
+  ],
+  "java/tomcat-pkcs12-objectidentifier-error.adoc": [
+    "整理舊版 Tomcat / Java 載入 PKCS#12 憑證時的相容性問題與排查方式。",
+    "遇到 PKCS#12、ObjectIdentifier 或憑證載入錯誤時。"
+  ],
+  "database/sql-date-time-format-conversion.adoc": [
+    "整理常用 SQL 日期時間格式，以及西元與民國年月日轉換方式。",
+    "處理報表、查詢條件或日期格式轉換。"
+  ],
+  "database/sqlserver-connectivity-docker-compose-guide.adoc": [
+    "SQL Server 網路連線、名稱解析與容器部署相關排查。",
+    "排查 SQL Server 連線或 Docker Compose 資料庫環境。"
+  ],
+  "reference/database-javascript-notes.adoc": [
+    "SQL 執行順序、JOIN 與 JavaScript 陣列。",
+    "查詢 SQL 或處理前端陣列。"
+  ],
+  "network/nginx-guide.adoc": [
+    "反向代理、路徑改寫、Template / Include、HTTPS、負載平衡、錯誤頁、安全設定與排錯。",
+    "學習 Nginx、建立設定，或查實務案例。"
+  ],
+  "network/nginx-directive-reference.adoc": [
+    "常用 directive 的 Context、用途與注意事項。",
+    "快速查找設定指令。"
+  ],
+  "network/cloud-onprem-web-architecture.adoc": [
+    "Cloud Nginx、地端 API / DB、安全邊界、BFF、前後端分離權限與微服務架構差異。",
+    "前端部署到雲端，但核心 Spring Boot 與資料庫仍保留在地端時。"
+  ],
+  "network/tls-tcp-smb-cifs-nfs.adoc": [
+    "網路分層、加密通道與檔案分享協定。",
+    "釐清連線與檔案分享問題。"
+  ],
+  "network/ssh-key-authentication-guide.adoc": [
+    "公私鑰角色、authorized_keys、Linux / Windows Server、OpenSSH、Portable 執行檔、Docker 與 PuTTY 金鑰操作。",
+    "建立 SSH 金鑰登入、部署公鑰或排查 `Server refused our key` 時。"
+  ],
+  "container/wsl-docker-engine-without-desktop.adoc": [
+    "在 WSL 2 中直接使用 Docker Engine，降低對 Docker Desktop 的依賴。",
+    "Windows 開發環境希望改用 WSL 2 Docker Engine 時。"
+  ],
+  "container/docker-compose-notes.adoc": [
+    "環境變數、healthcheck、volume、network 與掛載範例。",
+    "撰寫或維護 Compose。"
+  ],
+  "container/docker-cleanup-policy.adoc": [
+    "映像、容器、volume 與分環境清理策略。",
+    "規劃主機清理排程。"
+  ],
+  "container/container-shell-backspace.adoc": [
+    "stty、TERM、sh 與 bash 的互動式操作問題。",
+    "排查容器 Shell 異常。"
+  ],
+  "k8s/ckad-practice-notes.adoc": [
+    "CKAD 練習、kubectl 指令與 YAML 範本。",
+    "準備 CKAD。"
+  ],
+  "k8s/kubeadm-certificate-expiration.adoc": [
+    "kubeadm 憑證期限檢查、續期、Control Plane 重新載入、kubeconfig 與離線環境處理。",
+    "排查 `x509 certificate has expired` 或 kubeadm 憑證到期問題。"
+  ],
+  "k8s/ingress-nginx-troubleshooting.adoc": [
+    "Ingress、Service、forwarded headers 與多層 Proxy。",
+    "排查 Kubernetes 導流。"
+  ],
+  "k8s/pv-local-to-cifs.adoc": [
+    "PV/PVC 設定、資料搬移、驗證與 rollback。",
+    "規劃 Storage 遷移。"
+  ],
+  "security/web-crypto-basics.adoc": [
+    "加密、雜湊、簽章、憑證、JWT 與密碼儲存。",
+    "釐清安全機制用途。"
+  ],
+  "security/digital-certificates-guide.adoc": [
+    "憑證格式、CSR、憑證鏈與 Spring Boot PEM、CRT／KEY、P12、JKS SSL Bundle 範例。",
+    "申請、轉換或排查 HTTPS 憑證。"
+  ],
+  "security/certificate-renewal-hot-reload.adoc": [
+    "效期縮短、ACME 網域驗證、續期 hook、Spring Boot／Tomcat／Nginx 重新載入與驗證。",
+    "建立自動續期流程，或希望更新憑證時避免重啟業務服務。"
+  ],
+  "security/web-security-headers.adoc": [
+    "CSP、HSTS、CORS、Cookie 與瀏覽器安全規則。",
+    "設定 Web 安全 Header。"
+  ],
+  "security/dependency-check-nvd-mirror-guide.adoc": [
+    "NVD Mirror、CLI、Maven、GitLab CI 與報表判讀。",
+    "建立內網弱點掃描流程。"
+  ],
+  "tools/git-branch-fetch-pull-mr-workflow.adoc": [
+    "原創 Git 流程圖、fetch / pull / merge、dev 與 feature 同步、分支清理，以及 GitLab MR / GitHub PR 的建立與更新。",
+    "多人共用 GitLab / GitHub、已開 MR 後同步 dev 或想分清本機與遠端操作時。"
+  ],
+  "tools/gitlab-github-first-use-guide.adoc": [
+    "快速對照 MR / PR、Protected Branch / Ruleset、Runner、CI/CD 與新 Repository 建議設定。",
+    "第一次從 GitLab 切換到 GitHub 時快速建立對應觀念。"
+  ],
+  "tools/gitlab-github-operations-guide.adoc": [
+    "MR/PR、Reviewer、Assignee、CI/CD、Ruleset、分支保護與新 repository 檢查清單。",
+    "從 GitLab 轉換到 GitHub，或建立新的 GitHub repository。"
+  ],
+  "tools/dependency-update-guide.adoc": [
+    "npm、pnpm、Maven、Gradle 更新與驗證流程。",
+    "處理套件升級與弱點修補。"
+  ],
+  "tools/ide-shortcuts-comparison.adoc": [
+    "搜尋、導航、重構、執行、除錯與視窗快捷鍵。",
+    "跨 IDE 開發與快捷鍵查找。"
+  ],
+  "tools/nssm-windows-service-guide.adoc": [
+    "使用 NSSM 管理 Java 程式的 Windows Service 啟停與自動啟動。",
+    "需要讓 Java JAR 在 Windows 背景服務化執行時。"
+  ],
+  "tools/notepadpp-delete-matching-lines.adoc": [
+    "使用 Notepad++ 搜尋與刪除符合條件的資料列。",
+    "快速清理文字檔內容時。"
+  ],
+  "tools/ai-cli-notes.adoc": [
+    "Codex、Claude Code、Gemini CLI 與工作流程。",
+    "規劃 AI CLI 使用方式。"
+  ],
+  "tools/self-hosted-ai-code-review-platform-guide.adoc": [
+    "Runtime 與模型選型、SGLang、vLLM、NIM、Nginx、GitLab CI、Token、安全與 MR 審查流程。",
+    "規劃地端 AI 推論服務、比較模型與 Runtime，或將 AI Code Review 導入 GitLab。"
+  ],
+  "reference/technical-links.adoc": [
+    "常用官方文件、工具文件與技術參考連結。",
+    "快速查找外部資料來源。"
+  ],
+  "reference/http-network-notes.adoc": [
+    "HTTP 狀態碼、Request Method、網路指令與 OSI 協定。",
+    "查找 Web 請求與網路基礎。"
+  ],
+  "reference/linux-shell-notes.adoc": [
+    "Bash、Linux 指令、權限、目錄與套件管理器。",
+    "操作 Linux 主機或 Shell。"
+  ],
+  "reference/editor-cli-notes.adoc": [
+    "Nano、vi / vim、grep 與 Git 基本操作。",
+    "終端機編輯與搜尋內容。"
+  ],
+  "reference/development-tools-notes.adoc": [
+    "Curl、JavaScript DOM、Maven 等工具內容。",
+    "開發、測試 API 或處理建置。"
+  ],
+  "reference/container-k8s-notes.adoc": [
+    "Docker、Dockerfile、Kubernetes 與 Minikube 指令。",
+    "操作容器與 Kubernetes 開發環境。"
+  ],
+  "reference/java-frontend-concepts.adoc": [
+    "Java 分層、Spring Boot Profile 與前端架構名詞。",
+    "規劃專案結構或釐清名詞。"
+  ],
+  "reference/ai-cli-notes.adoc": [
+    "SELinux、RamaLama、Codex CLI 與模型工具。",
+    "操作地端模型或 AI CLI。"
+  ],
+  "reference/land-office-terms-en.adoc": [
+    "常見地政名詞中英文對照。",
+    "文件撰寫與欄位命名。"
+  ],
+  "reference/taiwan-county-id-codes.adoc": [
+    "縣市英文名稱、行政區代碼與身分證字號首碼。",
+    "查找公開代碼對照。"
+  ],
+  "contributing/writing-style.adoc": [
+    "AsciiDoc 文件的標題、命名、範例、連結與公開內容規範。",
+    "新增或整理網站文件。"
+  ],
+  "contributing/asciidoc-format-conversion-guide.adoc": [
+    "HTML、PDF、Reveal.js、DocBook、DOCX、批次轉換、Maven 與個資檢查。",
+    "將 AsciiDoc 發布成其他格式，或把 Word 文件移轉成 AsciiDoc。"
+  ],
+  "contributing/markdown-format-conversion-guide.adoc": [
+    "Markdown 文件轉換、輸出與格式整理方式。",
+    "需要把 Markdown 發布成其他格式或整理既有文件時。"
+  ]
+}
