@@ -60,7 +60,9 @@
   const historyLabel = '最近閱讀'
   let selected = all
 
-  function bookmark(note) {
+  let refreshArticleBookmark = () => {}
+
+  function bookmark(note, article = false) {
     const button = element('button', '', 'bookmark')
     function update() {
       const active = stars.has(note.path)
@@ -70,6 +72,7 @@
       button.setAttribute('aria-pressed', String(active))
     }
     update()
+    if (article) refreshArticleBookmark = update
     button.onclick = () => {
       if (stars.has(note.path)) stars.delete(note.path)
       else stars.add(note.path)
@@ -221,7 +224,7 @@
       category.href = back.href + "?topic=" + encodeURIComponent(current.topic)
       crumbs.replaceChildren(back, category)
       save('docs-recent', [current.path, ...recent.filter(p => p !== current.path)].slice(0, 12))
-      $('.doc__header').append(bookmark(current))
+      $('.doc__header').append(bookmark(current, true))
     }
     $('.search-open').hidden = false
     $('#finder button').onclick = () => dialog.close()
@@ -264,9 +267,11 @@
   window.addEventListener('pageshow', event => {
     if (!event.persisted) return
     if (dialog.open) dialog.close()
+    // 快取還原的文章頁也必須同步收藏，避免覆蓋離開期間的變更。
+    stars.clear()
+    read('docs-stars').forEach(path => stars.add(path))
+    refreshArticleBookmark()
     if (home) {
-      stars.clear()
-      read('docs-stars').forEach(path => stars.add(path))
       recent.splice(0, recent.length, ...read('docs-recent'))
       $('#star-count').textContent = stars.size
       $('#recent-count').textContent = recent.length
