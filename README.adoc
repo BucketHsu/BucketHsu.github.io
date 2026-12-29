@@ -27,6 +27,7 @@
 [source,bash]
 ----
 npm ci
+npm install --no-save --no-package-lock asciidoctor-kroki@0.18.1
 mvn -B -DskipTests generate-resources
 npm run docs:site
 ----
@@ -45,6 +46,7 @@ mvn -B -DskipTests generate-resources
 [source,bash]
 ----
 npm ci
+npm install --no-save --no-package-lock asciidoctor-kroki@0.18.1
 npm run docs:antora
 ----
 
@@ -65,7 +67,7 @@ target/generated-docs/site/
 
 == GitHub Pages
 
-推送到 `main` 後，GitHub Actions 會先驗證 Maven AsciiDoc 建置，再建立 Antora 文件網站，最後發布 `target/generated-docs/site/` 到 GitHub Pages。
+推送到 `main` 後，GitHub Actions 會建立 Antora 文件網站與搜尋索引，最後發布 `target/generated-docs/site/` 到 GitHub Pages。
 
 workflow 位置：
 
@@ -80,7 +82,17 @@ workflow 位置：
 
 * 文件是否放在 `docs/modules/ROOT/pages/` 底下的合適分類目錄。
 * `docs/modules/ROOT/nav.adoc` 是否需要加入導覽連結。
-* `docs/modules/ROOT/pages/index.adoc` 是否需要加入首頁分類表格。
+* 首頁與搜尋共用導覽。分類使用 `* 分類名稱`，文章使用 `** xref:目錄/檔名.adoc[標題]`，每篇放在一個分類。
+* 可在 `scripts/summaries.json` 補上 `"目錄/檔名.adoc": ["文章重點", "適用情境"]`。未提供摘要也能搜尋。
+
+== 查閱與測試
+
+使用 `npm run docs:site` 產生含全文索引的網站。僅執行 `docs:antora` 時可依標題及分類搜尋。
+在專案根目錄執行 `python -m http.server 8080 --directory target/generated-docs/site`，開啟 http://localhost:8080/ 。
+
+* 首頁可選擇主題、排序、搜尋，用空格分隔多個關鍵字。按下 `/` 搜尋，按 Enter 開啟第一筆，文章內按 Esc 關閉搜尋。
+* 星號收藏與最近閱讀的 12 篇存在目前瀏覽器。網址保留篩選條件，分享時請留意搜尋文字。
+* 發布前確認手機版的分類列、文章目錄、程式碼複製和深色模式。
 * 文字風格是否符合文件撰寫規範。
 
 == 開發者常用指令
@@ -89,6 +101,7 @@ workflow 位置：
 ----
 git status
 npm ci
+npm install --no-save --no-package-lock asciidoctor-kroki@0.18.1
 mvn -B -DskipTests generate-resources
 npm run docs:antora
 npm run docs:site

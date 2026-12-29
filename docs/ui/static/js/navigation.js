@@ -70,6 +70,7 @@
       'a[href], button:not([disabled]), [tabindex]:not([tabindex="-1"])'
     );
 
+    focusable = Array.from(focusable).filter(function (el) { return el.getClientRects().length; });
     if (!focusable.length) {
       return;
     }
@@ -162,9 +163,6 @@
     var expanded = [];
 
     navRoot.querySelectorAll('.nav-item.has-children.is-expanded').forEach(function (item) {
-      if (!item.matches(':scope')) {
-        return;
-      }
       var key = getItemKey(item);
       if (key) {
         expanded.push(key);
@@ -235,8 +233,8 @@
       }
     });
 
-    navRoot.querySelectorAll(':scope > .nav-list > .nav-item.has-children').forEach(function (item) {
-      setExpanded(item, true);
+    navRoot.querySelectorAll(".nav-link").forEach(function (link) {
+      if (link.pathname === location.pathname) link.setAttribute("aria-current", "page");
     });
 
     navRoot.querySelectorAll('.nav-link[aria-current="page"]').forEach(function (currentLink) {
